@@ -1,34 +1,37 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Contact Manager",
   description: "Simple first Project",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+// export default function RootLayout({
+//   children,
+// }: Readonly<{
+//   children: React.ReactNode;
+// }>) {
+//   return (
+//     <html lang="en">
+//       <body>
+//         <div>
+//           {children}
+//         </div>
+//       </body>
+//     </html>
+//   );
+// }
+
+const RootLayout = (props: { children: React.ReactNode }) => {
+// const RootLayout = ({ children }: { children: React.ReactNode }) => { //destructuring based  
+// props: Readonly<{ children: React.ReactNode }> //adding property to remove changing of variables
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body>
+        <div className="min-h-screen bg-gray-50">{props.children}</div>
       </body>
     </html>
   );
-}
+};
+
+export default RootLayout;

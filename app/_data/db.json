@@ -1,0 +1,19 @@
+{
+    "contacts": [
+        {
+            "id" : "1",
+            "name": "Trayamb Rathore",
+            "email": "abc@gmail.com",
+            "userId": "1"
+        }
+    ],
+    "users": [
+        {
+            "id": "1",
+            "name": "Virat Kohli",
+            "email": "virat@gmail.com",
+            "password": "1234"
+            
+        }
+    ]
+}
